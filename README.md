@@ -1,4 +1,4 @@
-<img width="1600" height="900" alt="DLCD EXPT-4" src="https://github.com/user-attachments/assets/3c216cd2-4f85-4cdc-8596-56e95a66adc9" /># Exp-4-Mux-Demux
+
 # Design and Verification of 2:1 Multiplexer and 1:2 Demultiplexer
 ## Aim
 To design and verify a 2:1 Multiplexer and a 1:2 Demultiplexer using Verilog HDL.
